@@ -29,3 +29,5 @@
 - [ ] bird book
 - [ ] cooler
 - [ ] lots of towels
+- [ ] camera
+- [ ] binoculars
