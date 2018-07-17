@@ -15,6 +15,9 @@
 - [ ] 2 big bottles of drinking water
 
 ## Things to bring
+- [ ] dog food
+- [ ] rope for dog
+- [ ] hammock
 - [ ] fishing rod & tackle
 - [ ] notebook
 - [ ] books
