@@ -15,6 +15,7 @@
 - [ ] 2 big bottles of drinking water
 
 ## Things to bring
+- [ ] life jackets if we got them (particularly for yuri)
 - [ ] dog food
 - [ ] rope for dog
 - [ ] hammock
@@ -27,3 +28,4 @@
 - [ ] smores stuff
 - [ ] bird book
 - [ ] cooler
+- [ ] lots of towels
